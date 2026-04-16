@@ -76,12 +76,17 @@ print("Valor p:", round(p, 5))
 # =========================
 # 8. CONCLUSIÓN
 # =========================
-if corr > 0.6:
-    conclusion = "Fuerte relación entre estrato y precio"
-elif corr > 0.3:
-    conclusion = "Relación moderada entre estrato y precio"
+if p < 0.05:
+    if corr > 0.6:
+        conclusion = "Existe una fuerte relación significativa entre el estrato y el precio de los arriendos."
+    elif corr > 0.3:
+        conclusion = "Existe una relación moderada significativa entre el estrato y el precio de los arriendos."
+    else:
+        conclusion = "Existe una relación débil pero significativa entre el estrato y el precio de los arriendos."
 else:
-    conclusion = "Relación débil entre estrato y precio"
+    conclusion = ("No se encontró una relación significativa entre el estrato socioeconómico y el precio "
+                  "de los arriendos en Cartagena. Aunque la correlación es ligeramente negativa "
+                  f"({round(corr,3)}), su magnitud es débil y el valor p ({round(p,5)}) indica que no es estadísticamente significativa.")
 
 print("\n" + "="*60)
 print("🧠 RESPUESTA A LA PREGUNTA")

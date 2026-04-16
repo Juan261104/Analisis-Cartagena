@@ -2,8 +2,8 @@ PREGUNTA:
 ¿Cuál es la relación entre el estrato socioeconómico y el precio de los arriendos en Cartagena?
 
 RESULTADOS:
-Correlación: -0.151
-Valor p: 0.06462
+Correlación: 0.005
+Valor p: 0.94908
 
 CONCLUSIÓN:
-Relación débil entre estrato y precio
+No se encontró una relación significativa entre el estrato socioeconómico y el precio de los arriendos en Cartagena. Aunque la correlación es ligeramente negativa (0.005), su magnitud es débil y el valor p (0.94908) indica que no es estadísticamente significativa.
